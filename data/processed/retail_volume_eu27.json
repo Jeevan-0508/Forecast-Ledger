@@ -6,8 +6,8 @@
   "frequency": "quarterly",
   "role": "forecastable",
   "description": "Retail trade volume of sales, EU27, index 2021=100, seasonally & calendar adjusted",
-  "dataset_updated": "2026-11-28T11:00:00+0100",
-  "fetched_at": "2026-11-30T17:29:57.172349+00:00",
+  "dataset_updated": "2026-12-05T11:00:00+0100",
+  "fetched_at": "2026-12-07T17:38:32.949314+00:00",
   "records": [
     {
       "period": "2000-Q1",
@@ -111,7 +111,7 @@
     },
     {
       "period": "2006-Q2",
-      "value": 85.7
+      "value": 85.8
     },
     {
       "period": "2006-Q3",
@@ -411,7 +411,7 @@
     },
     {
       "period": "2025-Q1",
-      "value": 102.5
+      "value": 102.6
     },
     {
       "period": "2025-Q2",
@@ -435,7 +435,7 @@
     },
     {
       "period": "2026-Q3",
-      "value": 104.9
+      "value": 105.0
     }
   ]
 }
